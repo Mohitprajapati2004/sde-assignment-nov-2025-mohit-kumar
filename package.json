@@ -1,0 +1,13 @@
+{
+  "name": "sde-assignment-nov-2025-mohit-kumar",
+  "version": "1.0.0",
+  "description": "NodeJS module to merge discontinuous time ranges",
+  "main": "my-module.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "mohit kumar",
+  "license": "MIT",
+  "type": "commonjs"
+}
